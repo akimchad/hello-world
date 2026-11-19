@@ -1,0 +1,5 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="128" height="128" viewBox="0 0 128 128">
+  <rect width="128" height="128" rx="18" fill="#ffd21f"/>
+  <polygon points="64,6 76,44 118,30 88,62 122,92 78,84 64,124 50,84 6,92 40,62 10,30 52,44" fill="#e8202a" stroke="#111" stroke-width="5" stroke-linejoin="round"/>
+  <text x="64" y="76" font-family="Impact, Arial Black, sans-serif" font-size="34" text-anchor="middle" fill="#fff" stroke="#111" stroke-width="3" paint-order="stroke">FT</text>
+</svg>

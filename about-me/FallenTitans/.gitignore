@@ -1,0 +1,4 @@
+# Godot 4 editor cache
+.godot/
+/android/
+/build/
